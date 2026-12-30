@@ -1,11 +1,23 @@
 # 🍽️ THE HUNGRY HUB
 ### WAD Mini Project – Restaurant Landing Page
 
+A modern and responsive restaurant landing webpage developed as a Web Application Development (WAD) mini project.
+
+## 🌐 Live Website
+
+**Visit The Hungry Hub:**  
+https://dg02-code.github.io/The-Hungry-Hub/
+
+## 💻 GitHub Repository
+
+**Source Code:**  
+https://github.com/dg02-code/The-Hungry-Hub
+
+---
+
 ## 📌 Project Overview
 
-The Hungry Hub is a modern and responsive restaurant landing webpage developed as a Web Application Development (WAD) mini project.
-
-The webpage provides information about a restaurant, its specialities, food menu, and contact details through an attractive and user-friendly interface.
+The Hungry Hub is a modern and responsive restaurant landing webpage designed to showcase restaurant information, specialities, food menus, prices, and contact details through an attractive and user-friendly interface.
 
 The project focuses on creating an elegant restaurant webpage using HTML5 and CSS3.
 
@@ -17,7 +29,7 @@ This project is developed collaboratively by:
 2. **Omkar Ghodke**
 3. **Sangharsh Gavhane**
 
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 - To understand the fundamentals of HTML and CSS.
 - To develop an attractive restaurant landing webpage.
@@ -27,11 +39,12 @@ This project is developed collaboratively by:
 
 ## 🛠️ Technologies Used
 
-- HTML5 – Structure of the webpage.
-- CSS3 – Styling and layout.
-- Google Fonts – Typography.
-- Unsplash – Food and restaurant images.
-- GitHub – Version control and project collaboration.
+- **HTML5** – Structure of the webpage.
+- **CSS3** – Styling, layouts, and responsive design.
+- **Google Fonts** – Typography.
+- **Unsplash** – Food and restaurant images.
+- **GitHub** – Version control and project collaboration.
+- **GitHub Pages** – Hosting and publishing the live website.
 
 ## ✨ Features
 
@@ -40,9 +53,11 @@ This project is developed collaboratively by:
 - About Us section.
 - Food specialities section.
 - Why Choose Us section.
+- Food menu with prices.
 - Contact information.
-- Responsive design.
+- Responsive webpage design.
 - Hover effects and smooth scrolling.
+- Attractive and user-friendly interface.
 
 ## 📂 Project Structure
 
@@ -62,26 +77,28 @@ The_Hungry_Hub/
 1. Download or clone this repository.
 2. Open the project folder in Visual Studio Code.
 3. Open the `index.html` file.
-4. Right-click and select Open with Live Server.
+4. Right-click and select **Open with Live Server**.
 5. The webpage will open in your browser.
 
-An internet connection is required for externally hosted images and Google Fonts.
+**Note:** An active internet connection is required for externally hosted images and Google Fonts.
 
 ## 👥 Team Collaboration
 
-All three team members participated in the development and preparation of the project.
+All three team members participated in the development and preparation of this project.
 
-GitHub is used to maintain and share the project files.
+GitHub is used to maintain, share, and manage the project files collaboratively.
 
 ## 📚 Conclusion
 
 The Hungry Hub demonstrates the practical implementation of HTML5 and CSS3 concepts through a restaurant landing webpage.
 
-This project helped us understand webpage structure, styling, responsive layouts, and collaborative development.
+This project helped us understand webpage structure, styling, responsive layouts, navigation, and collaborative development using GitHub.
 
 ---
 
-**Project Name:** The Hungry Hub  
-**Subject:** Web Application Development (WAD)  
-**Project Type:** Mini Project  
-**Academic Year:** 2026–2027
+### 📋 Project Details
+
+- **Project Name:** The Hungry Hub
+- **Subject:** Web Application Development (WAD)
+- **Project Type:** Mini Project
+- **Academic Year:** 2026–2027
